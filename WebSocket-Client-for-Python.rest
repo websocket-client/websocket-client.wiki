@@ -9,7 +9,9 @@ License
 
  - LGPL
 
-**Installation**
+Installation
+===========================
+
 
 This module is tested on only Python 2.7.
 
@@ -17,12 +19,14 @@ Type "python setup.py install" or "pip install websocket-client" to install.
 
 This module does not depend on any other module.
 
-** Download **
+Download
+===========================
 
  - v0.4.0 : https://github.com/liris/websocket-client/zipball/v0.4.0
 
 
-** Example **
+Example
+===========================
 
 Low Level API example::
 
