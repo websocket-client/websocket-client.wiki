@@ -23,7 +23,7 @@ Download
 ===========================
 
 - v0.4.0 :
- - https://github.com/liris/websocket-client/zipball/v0.4.0
+-- https://github.com/liris/websocket-client/zipball/v0.4.0
 
 
 Example
