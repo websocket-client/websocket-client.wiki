@@ -7,7 +7,7 @@ websocket-client module  is WebSocket client for python. This provide the low le
 License
 ===========================
 
- - LGPL
+- LGPL
 
 Installation
 ===========================
@@ -22,7 +22,8 @@ This module does not depend on any other module.
 Download
 ===========================
 
- - v0.4.0 : https://github.com/liris/websocket-client/zipball/v0.4.0
+- v0.4.0 :
+ - https://github.com/liris/websocket-client/zipball/v0.4.0
 
 
 Example
