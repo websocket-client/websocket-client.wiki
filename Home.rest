@@ -23,7 +23,8 @@ This module does not depend on any other module.
 
 Download
 ===========================
-
+- v0.7.0 :
+ - https://github.com/liris/websocket-client/zipball/v0.7.0
 - v0.6.0 :
  - https://github.com/liris/websocket-client/zipball/v0.6.0
 - v0.5.0 :
