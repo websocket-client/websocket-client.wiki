@@ -23,6 +23,8 @@ This module does not depend on any other module.
 
 Download
 ===========================
+- v0.8.0 :
+ - https://github.com/liris/websocket-client/zipball/v0.8.0
 - v0.7.0 :
  - https://github.com/liris/websocket-client/zipball/v0.7.0
 - v0.6.0 :
@@ -126,6 +128,16 @@ example::
 
 ChangeLog
 ===========================
+
+- v0.8.0
+
+  - many bug fix
+  - some performance improvement
+
+- v0.7.0
+
+  - fixed problem to read long data.(ISSUE#12)
+  - fix buffer size boundary violation
 
 - v0.6.0
 
