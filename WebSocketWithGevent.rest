@@ -5,7 +5,9 @@ WebSocket client with gevent
 gevent(http://www.gevent.org/) is a coroutine-based Python networking library. You can use websocket-client with gevent.
 It is easy to use. At first, apply monkey patch. And that's all.
 
-example::
+example:
+
+.. code:: python
 
   import gevent
   from gevent import monkey
